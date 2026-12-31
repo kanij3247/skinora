@@ -1,0 +1,43 @@
+# Dependencies (re-created with `npm run install:all`)
+node_modules/
+
+# Environment variables — NEVER commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output
+client/dist/
+dist/
+build/
+
+# Uploads (user-uploaded images, created at runtime)
+server/uploads/
+
+# Database dumps / local data
+*.dump
+*.bson
+dump/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / tool folders (the shared VS Code project settings are kept)
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.swp
+.claude/
+
+# Local database backups (contain customer data — never commit)
+backups/

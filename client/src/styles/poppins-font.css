@@ -1,0 +1,71 @@
+/* The Poppins font files are in client/public/fonts (licence: OFL.txt there).
+   Which weight is used where:
+   300 Light + Light Italic  quotes and the soft italic words inside headings
+   400 Regular               normal text
+   500 Medium                big headings, menu, buttons, labels
+   600 SemiBold              logo, prices, badges, small headings
+   size-adjust makes Poppins a little smaller, because its letters are wide. */
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 95%;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+  size-adjust: 95%;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 95%;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  size-adjust: 95%;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 95%;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 95%;
+}
+
+/* Headings: letters slightly closer together */
+h1,
+h2,
+h3,
+.section-title,
+.page-head h1,
+.story-quote {
+  letter-spacing: -0.015em;
+}
+
+.story-quote,
+.auth-brand-tag {
+  font-style: italic;
+  font-weight: 300;
+}

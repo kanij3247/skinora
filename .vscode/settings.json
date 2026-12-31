@@ -1,0 +1,33 @@
+{
+  // Used when you open the Skinora folder directly (File → Open Folder…).
+  // For the labelled sections, open Skinora.code-workspace instead.
+
+  // Hide downloaded libraries and Git internals from the Explorer (they are NOT deleted).
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/.git": true
+  },
+  // Keep search results focused on your own code.
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/package-lock.json": true,
+    "**/dist": true,
+    "**/logs": true,
+    "**/uploads": true,
+    // Guides and reports repeat the website's texts, so they are left out too.
+    "docs": true,
+    "README.md": true,
+    "backups": true
+  },
+  // Protect files that must never be edited by hand: they open read-only.
+  "files.readonlyInclude": {
+    "**/node_modules/**": true,
+    "**/package-lock.json": true
+  },
+  "files.watcherExclude": {
+    "**/node_modules/**": true
+  },
+  // Show every folder on its own line (easier for beginners).
+  "explorer.compactFolders": false,
+  "explorer.sortOrder": "foldersNestsFiles"
+}
